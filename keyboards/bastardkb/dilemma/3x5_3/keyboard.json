@@ -25,7 +25,7 @@
         }
     },
     "encoder": {
-        "enabled" : true,
+        "enabled" : false,
         "rotary" : [
             {"pin_a": "GP25", "pin_b": "GP24"}
         ]

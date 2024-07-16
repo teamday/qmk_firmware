@@ -22,7 +22,7 @@
 #define PERMISSIVE_HOLD
 
 // Prevent normal rollover on alphas from accidentally triggering mods.
-#define IGNORE_MOD_TAP_INTERRUPT
+// # define IGNORE_MOD_TAP_INTERRUPT
 // Enable rapid switch from tap to hold, disables double tap hold auto-repeat.
 #define TAPPING_FORCE_HOLD
 
@@ -61,20 +61,19 @@
 #define RP2040_BOOTLOADER_DOUBLE_TAP_RESET_LED GP17
 
 /* Bootmagic. */
-#define BOOTMAGIC_LITE_ROW_RIGHT 4
-#define BOOTMAGIC_LITE_COLUMN_RIGHT 0
+// # define BOOTMAGIC_LITE_ROW_RIGHT 4
+// # define BOOTMAGIC_LITE_COLUMN_RIGHT 0
 
 /* RGB settings. */
-#define RGBLED_NUM 72
-#define RGBLED_SPLIT \
-    { 36, 36 }
+// # define RGBLED_NUM 72
+// # define RGBLED_SPLIT \    { 36, 36 }
 
 /* RGB matrix support. */
 #ifdef RGB_MATRIX_ENABLE
 #    define SPLIT_TRANSPORT_MIRROR
 #    define RGB_MATRIX_LED_COUNT RGBLED_NUM
 #    define RGB_MATRIX_SPLIT RGBLED_SPLIT
-#define RGB_MATRIX_MAXIMUM_BRIGHTNESS 200
+#define RGB_MATRIX_MAXIMUM_BRIGHTNESS 176
 #    define RGB_DISABLE_WHEN_USB_SUSPENDED
 #    define RGB_MATRIX_KEYPRESSES
 #    define RGB_MATRIX_FRAMEBUFFER_EFFECTS

@@ -23,7 +23,7 @@
 #define SPLIT_HAND_PIN_LOW_IS_LEFT // High -> right, Low -> left.
 
 /* RGB settings. */
-#define RGB_DI_PIN GP10
+#define WS2812_DI_PIN GP10
 
 /* VBUS detection. */
 #define USB_VBUS_PIN GP19
@@ -52,11 +52,14 @@
 #define RP2040_BOOTLOADER_DOUBLE_TAP_RESET_LED GP17
 
 /* Bootmagic. */
-#define BOOTMAGIC_LITE_ROW_RIGHT 4
-#define BOOTMAGIC_LITE_COLUMN_RIGHT 0
+// #define BOOTMAGIC_LITE_ROW_RIGHT 4
+// #define BOOTMAGIC_LITE_COLUMN_RIGHT 0
 
 /* RGB settings. */
-#define RGBLED_NUM 72
+#ifndef RGBLIGHT_LED_COUNT
+#define RGBLIGHT_LED_COUNT 72
+#endif
+// #  define RGBLED_NUM 72
 #define RGBLED_SPLIT \
     { 36, 36 }
 
