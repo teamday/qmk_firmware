@@ -33,3 +33,7 @@
  *   Mod(a)🠗 e🠗 Mod(a)🠕 e🠕 ➞ ae
  */
 #define IGNORE_MOD_TAP_INTERRUPT
+#define DYNAMIC_KEYMAP_LAYER_COUNT 8
+
+#define SPLIT_LAYER_STATE_ENABLE
+#define SPLIT_LED_STATE_ENABLE
