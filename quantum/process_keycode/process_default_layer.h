@@ -16,12 +16,6 @@
 
 #pragma once
 
-#    <<<<<<< HEAD:keyboards/bastardkb/dilemma/3x5_3/keymaps/via/config.h
-#    #ifdef VIA_ENABLE
-#    /* VIA configuration. */
-#    #    define DYNAMIC_KEYMAP_LAYER_COUNT 8
-#    #endif // VIA_ENABLE
-#
 #    /**
 #     * \brief Prevent normal rollover on alphas from accidentally triggering mods.
 #     *
@@ -32,9 +26,9 @@
 #     * With `IGNORE_MOD_TAP_INTERRUPT`, within `TAPPING_TERM`:
 #     *   Mod(a)🠗 e🠗 Mod(a)🠕 e🠕 ➞ ae
 #     */
-#    #define IGNORE_MOD_TAP_INTERRUPT
-#    #define DYNAMIC_KEYMAP_LAYER_COUNT 8
-#    =======
+#define IGNORE_MOD_TAP_INTERRUPT
+#define DYNAMIC_KEYMAP_LAYER_COUNT 8
+
 #include <stdint.h>
 #include <stdbool.h>
 #include "action.h"
