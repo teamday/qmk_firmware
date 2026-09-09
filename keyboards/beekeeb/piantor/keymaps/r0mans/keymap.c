@@ -103,9 +103,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     ),
     [2] = LAYOUT_split_3x6_3(
         KC_NO, KC_NO, KC_NO,   KC_NO,   KC_NO,   KC_NO,         KC_NO,   C(KC_INS), S(KC_INS), S(KC_DEL),  KC_NO,   KC_NO,
-        KC_NO, KC_NO, KC_LALT, KC_LCTL, KC_LSFT, KC_LGUI,         KC_NO,   KC_MS_L,   KC_MS_D,   KC_MS_U,    KC_MS_R, KC_NO,
-        KC_NO, KC_NO, KC_RALT, KC_NO,   KC_NO, KC_NO,         KC_INS,  KC_WH_L,   KC_WH_D,   KC_WH_U,    KC_WH_R, KC_NO,
-                               KC_NO,   KC_NO,   KC_NO,         KC_BTN2, KC_BTN1,   KC_BTN3
+        KC_NO, KC_NO, KC_LALT, KC_LCTL, KC_LSFT, KC_LGUI,         KC_NO,   MS_LEFT,   MS_DOWN,   MS_UP,    MS_RGHT, KC_NO,
+        KC_NO, KC_NO, KC_RALT, KC_NO,   KC_NO, KC_NO,         KC_INS,  MS_WHLL,   MS_WHLD,   MS_WHLU,    MS_WHLR, KC_NO,
+                               KC_NO,   KC_NO,   KC_NO,         MS_BTN2, MS_BTN1,   MS_BTN3
     ),
     [3] = LAYOUT_split_3x6_3(
         KC_NO, KC_PERC, KC_ASTR, KC_EQL,  KC_LCBR, KC_RCBR,        KC_NO,    KC_NO,   KC_NO,   KC_NO,   KC_NO, KC_NO,
