@@ -29,6 +29,10 @@
 #        define DILEMMA_MINIMUM_DEFAULT_DPI 400
 #    endif // DILEMMA_MINIMUM_DEFAULT_DPI
 
+#    ifndef DILEMMA_DEFAULT_DPI_INDEX
+#        define DILEMMA_DEFAULT_DPI_INDEX 3
+#    endif // DILEMMA_DEFAULT_DPI_INDEX
+
 #    ifndef DILEMMA_DEFAULT_DPI_CONFIG_STEP
 #        define DILEMMA_DEFAULT_DPI_CONFIG_STEP 200
 #    endif // DILEMMA_DEFAULT_DPI_CONFIG_STEP
@@ -316,7 +320,7 @@ bool process_record_kb(uint16_t keycode, keyrecord_t* record) {
 
 void eeconfig_init_kb(void) {
     g_dilemma_config.raw                 = 0;
-    g_dilemma_config.pointer_default_dpi = 3; // DPI=1000
+    g_dilemma_config.pointer_default_dpi = DILEMMA_DEFAULT_DPI_INDEX;
     write_dilemma_config_to_eeprom(&g_dilemma_config);
     maybe_update_pointing_device_cpi(&g_dilemma_config);
     eeconfig_init_user();

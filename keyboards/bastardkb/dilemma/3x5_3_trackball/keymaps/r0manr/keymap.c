@@ -107,11 +107,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
   [LAYER_MEDIA] = LAYOUT_split_3x5_3(
   // ╭─────────────────────────────────────────────╮ ╭─────────────────────────────────────────────╮
-        KC_NO, KC_NO,   KC_NO,   KC_NO,   KC_NO,       KC_VOLU,  KC_BRIU, UG_VALU, UG_HUEU,  UG_SATU,
+        KC_NO, KC_NO,   KC_NO,   KC_NO,   KC_NO,       KC_VOLU,  KC_BRIU, UG_VALU, UG_HUEU, UG_SATU,
   // ├─────────────────────────────────────────────┤ ├─────────────────────────────────────────────┤
-        KC_NO, KC_LALT, KC_LCTL, KC_LSFT, KC_LGUI,     KC_VOLD,  KC_BRID, UG_VALD, UG_HUED,  UG_SATD,
+        KC_NO, KC_LALT, KC_LCTL, KC_LSFT, KC_LGUI,     KC_VOLD,  KC_BRID, UG_VALD, UG_HUED, UG_SATD,
   // ├─────────────────────────────────────────────┤ ├─────────────────────────────────────────────┤
-        KC_NO, KC_RALT, KC_NO,   KC_NO, KC_NO,         KC_MUTE,  UG_TOGG, UG_NEXT,   BL_TOGG,    KC_NO,
+        KC_NO, KC_RALT, KC_NO,   KC_NO, KC_NO,         KC_MUTE,  UG_TOGG, UG_NEXT, BL_TOGG, DPI_MOD,
   // ╰─────────────────────────────────────────────┤ ├─────────────────────────────────────────────╯
                       KC_NO,   KC_NO,   KC_NO,         KC_NO, KC_NO,   KC_NO
   //                   ╰───────────────────────────╯ ╰──────────────────────────╯

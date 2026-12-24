@@ -35,10 +35,10 @@
 #define SPI_MISO_PIN GP20
 #define SPI_MOSI_PIN GP23
 #define POINTING_DEVICE_CS_PIN GP21 // legacy
-#define PMW33XX_CPI 800
+#define PMW33XX_CPI 1600
 
-/* Default pointer DPI: 200 + 3 * 200 = 800 DPI */
-#define DILEMMA_MINIMUM_DEFAULT_DPI 200
+/* Default pointer DPI: 400 + 2 * 200 = 800 DPI */
+#define DILEMMA_DEFAULT_DPI_INDEX 2
 
 /* Reset. */
 #define RP2040_BOOTLOADER_DOUBLE_TAP_RESET
