@@ -3,9 +3,11 @@
     "diode_direction": "ROW2COL",
     "features": {
         "bootmagic": true,
+        "caps_word": true,
         "extrakey": true,
         "mousekey": true,
-        "pointing_device": true
+        "pointing_device": true,
+        "tri_layer": true
     },
     "split": {
         "enabled": true
